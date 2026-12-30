@@ -1,6 +1,8 @@
 <div align="center">
 
-<h1>GraphAudit</h1>
+<p align="center">
+  <img src="docs/figures/logo.png" alt="GraphAudit" width="420">
+</p>
 <h3>When Do Metrics Favor Deleting the Wrong Nodes? A Request-Level Benchmark for Graph Unlearning</h3>
 
 <p><strong>KDD 2027 · Datasets and Benchmarks Track</strong></p>
