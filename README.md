@@ -25,7 +25,7 @@
 
 Can a forgetting metric favor deleting the wrong nodes? **GraphAudit** is a request-level benchmark for graph unlearning that evaluates execution fidelity by substituting requested training nodes one-for-one at fixed deletion volume and withholding execution labels from the scorer.
 
-- **Cardinality-Matched Substitution:** We inject wrong node IDs at fixed volume ($m = \lfloor |V|/10 \rfloor$) across nested substitution levels ($\rho \in \{0, 25\%, 50\%, 75\%, 100\%\}$) to separate deletion *identity* from deletion *size*.
+- **Cardinality-Matched Substitution:** We inject wrong node IDs at fixed volume ($m = \lfloor |V|/10 \rfloor$) across nested substitution levels ($\rho \in \{0, 25 \%, 50 \%, 75\%, 100\%\}$) to separate deletion *identity* from deletion *size*.
 - **Fixed-Input Audit & Target Cosine:** Querying all models on the original graph $G$ eliminates direct input-edit artifacts (reducing FT20 attack-gap reversals from **120/120** to **48/120**). On fixed inputs, **Target Cosine** outperforms test-node $\ell_1$ distance (**0.7717 vs. 0.6785** macro AUROC, paired 95% CI `[0.0481, 0.1271]`).
 - **Offset-Sensitivity & Failure Analysis:** We prove sharp bounds on how request-specific offsets move pooled AUROC without changing any paired margin, and release tools to audit substitution errors, unchanged models, and near-zero updates separately.
 
