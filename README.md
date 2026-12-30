@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="docs/figures/logo.png" alt="GraphAudit" width="420">
+  <img src="docs/figures/logo_light.png" alt="GraphAudit" width="420">
 </p>
 <h3>When Do Metrics Favor Deleting the Wrong Nodes? A Request-Level Benchmark for Graph Unlearning</h3>
 
