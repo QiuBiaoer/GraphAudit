@@ -1,0 +1,6 @@
+# Core offline replay, scoring API, and unit tests
+numpy>=2.0
+
+# Optional: required only for running fresh GNN training (scripts/run_experiment.py)
+# torch==2.6.0
+# torch-geometric==2.6.1

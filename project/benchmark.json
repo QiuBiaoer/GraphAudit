@@ -1,0 +1,31 @@
+{
+  "datasets": [
+    "cora",
+    "citeseer",
+    "photo"
+  ],
+  "substitution_levels": [
+    0,
+    25,
+    50,
+    75,
+    100
+  ],
+  "deletion_fraction": 0.1,
+  "calibration_jobs": 20,
+  "test_pairs": 40,
+  "intervention_pairs": 10,
+  "seed_start": 97100000,
+  "seed_stride_graph": 100000,
+  "seed_stride_pair": 100,
+  "model": {
+    "hidden_dim": 64,
+    "dropout": 0.5,
+    "base_epochs": 100,
+    "base_lr": 0.005,
+    "weight_decay": 1e-06,
+    "ft_steps": 20,
+    "ft_lr": 0.0005
+  },
+  "calibration_alpha": 0.1
+}
